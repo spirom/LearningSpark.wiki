@@ -11,6 +11,6 @@ Whenever these exampels are updated for a new Spark version, changes tend to be 
 5. The last example in dataframe.UDF now fails. I'll probably file a JIRA ticket for it, and put the link here. 
 6. With the introduction of more systematic reading and writing for dataframes, I took this opportunity to replace all uses oif the old deprecated techniques. 
 7. Again not really a 1.5.0 problem, but there are two more deprecations I couldn't find a good way to deal with: 
-7.1. In hiveql.UDAF the deprecated approach is the only one I've been able to figure out so far. 
-7.2. In queue based streaming, scala.collection.mutable.SynchronizedQueue has been deprecated for some time, but there doiesn't seemt o be a non-deprecated replacement that StreamignContext,queueStream() will accept as an input.
+    1. In hiveql.UDAF the deprecated approach is the only one I've been able to figure out so far. 
+    2. In queue based streaming, scala.collection.mutable.SynchronizedQueue has been deprecated for some time, but there doiesn't seemt o be a non-deprecated replacement that StreamignContext,queueStream() will accept as an input.
  
