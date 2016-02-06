@@ -3,7 +3,7 @@
 Whenever these examples are updated for a new Spark version, changes tend to be needed, and some are interesting and important. Starting with Spark 1.5.0, here are the details.
 ## Spark 1.6.0
 
-1. If youa re running the examples through sbt, you will now get a non-default JVM MaxPermSize setting so that the hiveql examples get enough memory to run. 
+1. If you are running the examples through `sbt`, you will now get a non-default JVM `MaxPermSize` setting so that the hiveql examples get enough memory to run. 
 2. The two versions of `UDT.scala` (one in `dataframe` and one in `sql`) used to depend on the fact that `ArrayData` and `GenericArrayData` were public in `org.apache.spark.sql.types`. This is no longer true in Spark 1.6.0, due to [SPARK-11273](https://issues.apache.org/jira/browse/SPARK-11273). More recently, as a result of [SPARK-11780](https://issues.apache.org/jira/browse/SPARK-11780), deprecated type aliases have been added back, and this change is slated for Spark 1.6.1.  
 
 ## Spark 1.5.0
