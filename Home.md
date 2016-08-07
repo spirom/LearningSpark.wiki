@@ -1,6 +1,40 @@
 # Spark Compatibility Notes
 
 Whenever these examples are updated for a new Spark version, changes tend to be needed, and some are interesting and important. Starting with Spark 1.5.0, here are the details.
+
+## Spark 2.0.0
+
+### Build failures
+
+1. dataframe/UDT.scala
+2. graphx/SecondDegreeNeighbors.scala
+3. hiveql/LateralViewExplode.scala
+4. hiveql/SimpleUDAF.scala
+5. hiveql/SimpleUDF.scala
+6. sql/CustomRelationProvider.scala
+7. sql/ExternalNonRectangular.scala
+8. sql/JSON.scala
+9. sql/JSONScehmaInference.scala
+10. sql/JSONTypes.scala
+11. sql/MixedJSONQuery.scala
+12. sql/OutputJSON.scala
+13. sql/RelationProviderFilterPushdown.scala
+14. sql/SchemaConversion.scala
+15. sql/UDF.scala
+16. sql/UDT.scala
+17. streaming/CustomReceiver.scala
+
+### Problems Resolved
+
+1. Dataframe.foreach needs more careful passing of println because of overload
+
+### Deprecations
+
+1. dataframe.registerTempTable
+2. Changes to user defined types: UserDefinedType => SQLUserDefinedType
+3. DataSet.partitionBy not supported -- seems to prefer Repartition
+4. graphx.mapReduceTriplets was deprecated in 1.2 and now gone -- replaced by aggregateMessages
+
 ## Spark 1.6.0
 
 1. If you are running the examples through `sbt`, you will now get a non-default JVM `MaxPermSize` setting so that the hiveql examples get enough memory to run. 
