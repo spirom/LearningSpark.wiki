@@ -27,13 +27,17 @@ Whenever these examples are updated for a new Spark version, changes tend to be 
 ### Problems Resolved
 
 1. Dataframe.foreach needs more careful passing of println because of overload
+2. User defined types (UDTs) have been removed
+3. DataSet.partitionBy not supported -- seems to prefer Repartition
+4. graphx.mapReduceTriplets was deprecated in 1.2 and now gone -- replaced by aggregateMessages
+5. Missing org.apache.spark.Logging but wasn't using it anyway
+6. A dataset is not an RDD
 
 ### Deprecations
 
 1. dataframe.registerTempTable
-2. Changes to user defined types: UserDefinedType => SQLUserDefinedType
-3. DataSet.partitionBy not supported -- seems to prefer Repartition
-4. graphx.mapReduceTriplets was deprecated in 1.2 and now gone -- replaced by aggregateMessages
+2. SQLContext
+
 
 ## Spark 1.6.0
 
